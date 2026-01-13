@@ -1,0 +1,4 @@
+Rules:
+1. Always check for null values
+2. Use version /api/v2/ for all APIs
+3. Follow secure coding practices

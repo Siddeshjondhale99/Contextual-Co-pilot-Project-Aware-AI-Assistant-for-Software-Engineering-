@@ -1,0 +1,2 @@
+Function getCart(user):
+returns user.cart.items

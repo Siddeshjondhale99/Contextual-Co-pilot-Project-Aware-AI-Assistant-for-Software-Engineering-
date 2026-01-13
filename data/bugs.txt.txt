@@ -1,0 +1,3 @@
+Bug 101:
+App crashes when user cart is empty.
+Fix: Always check if cart exists before accessing it.
